@@ -1,0 +1,428 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    overflow-x: hidden;
+
+    font-family: 'Poppins', sans-serif;
+    color: white;
+
+    background:
+        radial-gradient(circle at 15% 15%, #48238e 0%, transparent 35%),
+        radial-gradient(circle at 85% 85%, #124caa 0%, transparent 40%),
+        #09051d;
+}
+
+/* Background stars */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+    color: #bba8ff;
+    animation: twinkle 3s infinite ease-in-out;
+    opacity: 0.6;
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+/* Main birthday card */
+
+.birthday-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 650px;
+    padding: 50px 35px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(190, 170, 255, 0.3);
+    border-radius: 28px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 0 35px rgba(105, 65, 255, 0.2),
+        0 0 80px rgba(35, 110, 255, 0.12);
+}
+
+.crown {
+    color: #c5a7ff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.small-heading {
+    color: #9cb9ff;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 8vw, 65px);
+    color: #d7c5ff;
+
+    text-shadow: 0 0 25px #784bff;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: clamp(20px, 4vw, 28px);
+    font-weight: 400;
+    color: #8bbdff;
+    margin-bottom: 25px;
+}
+
+.birthday-icon {
+    font-size: 65px;
+    margin: 25px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.description {
+    max-width: 480px;
+    margin: 0 auto 30px;
+    color: #ddd5f5;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+/* Surprise button */
+
+button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 40px;
+
+    background: linear-gradient(120deg, #7544e8, #258aff);
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(102, 76, 255, 0.4);
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 35px #7653ff;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* Personal message */
+
+.hidden {
+    display: none;
+}
+
+#surpriseMessage {
+    margin-top: 30px;
+    animation: reveal 1s ease;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #9876ff,
+        transparent
+    );
+
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #cbb8ff;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+#surpriseMessage p {
+    color: #e0dcf7;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.closing {
+    color: #a9caff !important;
+}
+
+.signature {
+    color: #cbb8ff;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+footer {
+    margin-top: 40px;
+    color: #8d85b6;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 480px) {
+
+    .birthday-card {
+        padding: 40px 20px;
+    }
+
+    .small-heading {
+        letter-spacing: 2px;
+        font-size: 9px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+}
+
+/* BIG 20TH BIRTHDAY CELEBRATION */
+
+.age-celebration {
+    margin-top: 40px;
+    padding: 25px 15px;
+
+    border: 1px solid #7653ff;
+    border-radius: 20px;
+
+    background: rgba(72, 35, 142, 0.18);
+}
+
+.age-celebration h3 {
+    font-size: 21px;
+    color: #cbb8ff;
+}
+
+.cartoon-characters {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.dancer {
+    font-size: 45px;
+    display: inline-block;
+    animation: dance 0.8s infinite alternate;
+}
+
+.dancer:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.dancer:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes dance {
+    from {
+        transform: translateY(0) rotate(-10deg);
+    }
+
+    to {
+        transform: translateY(-15px) rotate(10deg);
+    }
+}
+
+#ageNumber {
+    font-size: 85px;
+    font-weight: bold;
+    color: #a98aff;
+
+    text-shadow:
+        0 0 15px #754cff,
+        0 0 35px #267bff;
+
+    margin: 15px 0;
+}
+
+.birthday-date {
+    margin-top: 25px;
+    color: #8bbdff;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+#countButton {
+    margin-top: 15px;
+}
+
+/* Final celebration */
+
+.celebration-mode {
+    animation: celebrationGlow 1s infinite alternate;
+}
+
+@keyframes celebrationGlow {
+    from {
+        box-shadow: 0 0 20px #754cff;
+    }
+
+    to {
+        box-shadow: 0 0 55px #267bff;
+    }
+}
+
+.confetti {
+    position: fixed;
+    top: -15px;
+    z-index: 100;
+    pointer-events: none;
+    animation: confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+/* MEMORY GALLERY */
+.gallery-section {
+    margin-top: 40px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(180, 150, 255, 0.3);
+    border-radius: 20px;
+}
+
+.gallery-section h2 {
+    color: #d8b4fe;
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.gallery-section p {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #a855f7;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #a855f7;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-grid img {
+        height: 160px;
+    }
+
+    .gallery-section h2 {
+        font-size: 20px;
+    }
+}
+/* FIREWORKS CELEBRATION */
+
+.firework {
+    position: fixed;
+    font-size: 30px;
+    pointer-events: none;
+    z-index: 9999;
+    animation: fireworkBurst 3s ease-out forwards;
+}
+
+@keyframes fireworkBurst {
+
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    40% {
+        transform: scale(2);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+}
